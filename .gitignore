@@ -1,0 +1,41 @@
+# Secrets & runtime environment
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Local databases & runtime data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+uploads/
+tmp/
+logs/
+
+# Android / Gradle (future Wave 2)
+android-listener/.gradle/
+android-listener/local.properties
+android-listener/**/build/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
