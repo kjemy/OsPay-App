@@ -24,10 +24,11 @@ venv/
 *.db-shm
 *.sqlite
 *.sqlite3
-data/
+/data/
 uploads/
 tmp/
 logs/
+dist/
 
 # Android / Gradle (future Wave 2)
 android-listener/.gradle/
